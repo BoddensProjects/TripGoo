@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripgoo - Explore The World</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('https://images.pexels.com/photos/221471/pexels-photo-221471.jpeg?cs=srgb&dl=pexels-pixabay-221471.jpg&fm=jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .video-bg {
+             background-image: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('https://images.unsplash.com/photo-1554425422-42b313b8656b?q=80&w=1974&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .custom-shadow {
+            box-shadow: 0px 8px 30px rgba(0, 188, 212, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <header class="absolute top-0 left-0 w-full z-50 py-4">
+        <div class="container mx-auto px-6 md:px-12">
+            <nav class="flex items-center justify-between">
+                <a href="#" class="text-white text-2xl font-bold">Tripgoo</a>
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="#" class="text-white hover:text-cyan-300 transition">Home</a>
+                    <a href="#" class="text-white hover:text-cyan-300 transition">Explore</a>
+                    <a href="#" class="text-white hover:text-cyan-300 transition">Activity</a>
+                    <a href="#" class="text-white hover:text-cyan-300 transition">About</a>
+                    <a href="#" class="text-white hover:text-cyan-300 transition">Contact</a>
+                </div>
+                <div class="hidden lg:block">
+                    <button class="bg-cyan-400 text-white px-6 py-2 rounded-lg hover:bg-cyan-500 transition">Sign Up</button>
+                </div>
+                <div class="lg:hidden">
+                    <button id="menu-btn" class="text-white">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white/90 backdrop-blur-sm rounded-lg shadow-lg m-6">
+            <a href="#" class="block text-gray-800 py-3 px-6 text-sm hover:bg-gray-100">Home</a>
+            <a href="#" class="block text-gray-800 py-3 px-6 text-sm hover:bg-gray-100">Explore</a>
+            <a href="#" class="block text-gray-800 py-3 px-6 text-sm hover:bg-gray-100">Activity</a>
+            <a href="#" class="block text-gray-800 py-3 px-6 text-sm hover:bg-gray-100">About</a>
+            <a href="#" class="block text-gray-800 py-3 px-6 text-sm hover:bg-gray-100">Contact</a>
+            <div class="p-4">
+                 <button class="w-full bg-cyan-400 text-white px-6 py-2 rounded-lg hover:bg-cyan-500 transition">Sign Up</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-bg h-[85vh] md:h-[90vh] rounded-b-[40px] flex items-center justify-center text-center text-white">
+            <div class="container mx-auto px-6 pt-24">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4">Explore the whole world <br> and enjoy its beauty</h1>
+                <p class="text-lg md:text-xl mb-12">Find your next island paradise</p>
+
+                <div class="bg-white/90 backdrop-blur-sm p-4 md:p-6 rounded-xl shadow-2xl max-w-4xl mx-auto">
+                    <form class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-5 gap-4 items-center">
+                        <div class="text-left">
+                            <label class="flex items-center text-gray-600 font-medium mb-1"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>Location</label>
+                            <input type="text" placeholder="e.g., Bora Bora" class="w-full text-gray-800 bg-transparent focus:outline-none">
+                        </div>
+                         <div class="text-left md:border-l md:pl-4">
+                            <label class="flex items-center text-gray-600 font-medium mb-1"><i data-feather="calendar" class="w-4 h-4 mr-2"></i>Date</label>
+                            <input type="date" class="w-full text-gray-800 bg-transparent focus:outline-none" value="2025-12-25">
+                        </div>
+                        <div class="text-left md:border-l md:pl-4">
+                            <label class="flex items-center text-gray-600 font-medium mb-1"><i data-feather="users" class="w-4 h-4 mr-2"></i>Guest</label>
+                            <select class="w-full text-gray-800 bg-transparent focus:outline-none">
+                                <option>2 Persons</option>
+                                <option>4 Persons</option>
+                                <option>6+ Persons</option>
+                            </select>
+                        </div>
+                        <div class="lg:col-span-2">
+                             <button type="submit" class="w-full bg-cyan-400 text-white px-8 py-3 rounded-lg hover:bg-cyan-500 transition font-semibold shadow-lg shadow-cyan-500/30">Search Now</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Popular Places</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://www.es.kayak.com/rimg/himg/da/eb/63/leonardo-352069-179204733-160537.jpg?width=836&height=607&crop=true" alt="Bora Bora" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800">Bora Bora</h3>
+                            <p class="text-gray-500 flex items-center mt-1"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>French Polynesia</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://www.sunsiyam.com/media/qnfnzgmq/ssiv_general_04.jpg?width=782&height=521&mode=max" alt="Maldives Beach" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800">Maldives Beach</h3>
+                            <p class="text-gray-500 flex items-center mt-1"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>Maldives</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                        <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?q=80&w=1932&auto=format&fit=crop" alt="Santorini" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800">Santorini Coast</h3>
+                            <p class="text-gray-500 flex items-center mt-1"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>Greece</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <div class="lg:w-1/2 text-center lg:text-left">
+                        <h2 class="text-3xl font-bold text-gray-800 mb-4">Travel to make sweet memories</h2>
+                        <p class="text-gray-600 mb-8">Find trips that fit your freedom and let you get back to nature.</p>
+                        <div class="space-y-6">
+                             <div class="flex items-start gap-4">
+                                <div class="bg-cyan-100 text-cyan-500 rounded-full p-3">
+                                    <i data-feather="compass" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg">Find trips that fit your freedom</h4>
+                                    <p class="text-gray-500">Discover curated journeys designed for ultimate flexibility and adventure.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-4">
+                                <div class="bg-cyan-100 text-cyan-500 rounded-full p-3">
+                                    <i data-feather="sun" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg">Get back to nature by travel</h4>
+                                    <p class="text-gray-500">Immerse yourself in stunning landscapes and reconnect with the natural world.</p>
+                                </div>
+                            </div>
+                             <div class="flex items-start gap-4">
+                                <div class="bg-cyan-100 text-cyan-500 rounded-full p-3">
+                                    <i data-feather="thumbs-up" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg">Get genius-level travel traceback</h4>
+                                    <p class="text-gray-500">Smart recommendations and easy booking to make your travel seamless.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 flex justify-center">
+                        <div class="relative w-[300px] h-[600px]">
+                             <img src="https://www.polynesiaparadise.com/wp-content/uploads/best-beaches-moorea-french-polynesia.jpg" alt="Moorea Island" class="w-full h-full object-cover rounded-[40px] shadow-2xl">
+                             <div class="absolute -top-4 -left-10 bg-white p-3 rounded-lg shadow-lg flex items-center gap-3 animate-pulse">
+                                <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-10 h-10 rounded-full" alt="User Avatar">
+                                <div>
+                                    <p class="text-sm font-semibold">"Amazing view!"</p>
+                                    <p class="text-xs text-gray-500">Just now</p>
+                                </div>
+                             </div>
+                              <div class="absolute bottom-16 -right-12 bg-white p-3 rounded-lg shadow-lg flex items-center gap-3 animate-pulse">
+                                <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-10 h-10 rounded-full" alt="User Avatar">
+                                <div>
+                                    <p class="text-sm font-semibold">"Best trip ever!"</p>
+                                    <p class="text-xs text-gray-500">2 min ago</p>
+                                </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-4">Explore more</h2>
+                <div class="flex justify-center flex-wrap gap-4 mb-12">
+                    <button class="bg-cyan-400 text-white px-5 py-2 rounded-lg">All</button>
+                    <button class="text-gray-500 hover:text-cyan-400 px-5 py-2">Recommended</button>
+                    <button class="text-gray-500 hover:text-cyan-400 px-5 py-2">Popular</button>
+                    <button class="text-gray-500 hover:text-cyan-400 px-5 py-2">Most Viewed</button>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                         <div class="relative">
+                            <img src="https://afar.brightspotcdn.com/dims4/default/32d0be2/2147483647/strip/true/crop/1788x894+106+0/resize/1440x720!/quality/90/?url=https%3A%2F%2Fk3-prod-afar-media.s3.us-west-2.amazonaws.com%2Fbrightspot%2F5e%2F9d%2F95558c6380b02d938e5daaaa35dd%2Foriginal-shutterstock-1436187389.jpg" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Amalfi Coast">
+                             <div class="absolute top-4 right-4 bg-white/80 p-2 rounded-full cursor-pointer"><i data-feather="bookmark" class="w-5 h-5 text-gray-600"></i></div>
+                             <div class="absolute bottom-4 left-4 bg-white/80 px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-1"><i data-feather="star" class="w-4 h-4 text-yellow-500 fill-current"></i> 4.8</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800">Amalfi Coast</h3>
+                            <div class="flex justify-between items-center mt-2">
+                                <p class="text-gray-500 flex items-center"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>Italy</p>
+                                <p class="text-lg font-bold text-cyan-500">$980<span class="text-sm font-normal text-gray-500">/person</span></p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                         <div class="relative">
+                            <img src="https://static0.thetravelimages.com/wordpress/wp-content/uploads/2025/07/kauai-aerial-view-na-pali-coast.jpg" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Kauai Island">
+                             <div class="absolute top-4 right-4 bg-white/80 p-2 rounded-full cursor-pointer"><i data-feather="bookmark" class="w-5 h-5 text-gray-600"></i></div>
+                              <div class="absolute bottom-4 left-4 bg-white/80 px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-1"><i data-feather="star" class="w-4 h-4 text-yellow-500 fill-current"></i> 4.9</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800">Kauai Island</h3>
+                            <div class="flex justify-between items-center mt-2">
+                                <p class="text-gray-500 flex items-center"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>Hawaii, USA</p>
+                                <p class="text-lg font-bold text-cyan-500">$1250<span class="text-sm font-normal text-gray-500">/person</span></p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                         <div class="relative">
+                            <img src="https://thaiholidayplanner.com/wp-content/uploads/2023/06/Thai-Holiday-Planner-Blog-Thailand-green-tropical-island-Cover.jpg" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Phi Phi Islands">
+                             <div class="absolute top-4 right-4 bg-white/80 p-2 rounded-full cursor-pointer"><i data-feather="bookmark" class="w-5 h-5 text-gray-600"></i></div>
+                              <div class="absolute bottom-4 left-4 bg-white/80 px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-1"><i data-feather="star" class="w-4 h-4 text-yellow-500 fill-current"></i> 4.7</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800">Phi Phi Islands</h3>
+                            <div class="flex justify-between items-center mt-2">
+                                <p class="text-gray-500 flex items-center"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>Thailand</p>
+                                <p class="text-lg font-bold text-cyan-500">$850<span class="text-sm font-normal text-gray-500">/person</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                         <div class="relative">
+                            <img src="https://lp-cms-production.imgix.net/2024-10/GettyRF482344994.jpg?auto=format,compress&q=72&fit=crop" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Seychelles">
+                             <div class="absolute top-4 right-4 bg-white/80 p-2 rounded-full cursor-pointer"><i data-feather="bookmark" class="w-5 h-5 text-gray-600"></i></div>
+                              <div class="absolute bottom-4 left-4 bg-white/80 px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-1"><i data-feather="star" class="w-4 h-4 text-yellow-500 fill-current"></i> 5.0</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800">Seychelles</h3>
+                            <div class="flex justify-between items-center mt-2">
+                                <p class="text-gray-500 flex items-center"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>East Africa</p>
+                                <p class="text-lg font-bold text-cyan-500">$1500<span class="text-sm font-normal text-gray-500">/person</span></p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                         <div class="relative">
+                            <img src="https://www.travelandleisure.com/thmb/6IIP4M9ARhSGGOlX99hr-NO365U=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/TAL-how-to-get-there-CORFUGR0624-a76be0f11a654314aa2afa37f7f30852.jpg" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Corfu">
+                             <div class="absolute top-4 right-4 bg-white/80 p-2 rounded-full cursor-pointer"><i data-feather="bookmark" class="w-5 h-5 text-gray-600"></i></div>
+                              <div class="absolute bottom-4 left-4 bg-white/80 px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-1"><i data-feather="star" class="w-4 h-4 text-yellow-500 fill-current"></i> 4.6</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800">Corfu</h3>
+                            <div class="flex justify-between items-center mt-2">
+                                <p class="text-gray-500 flex items-center"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>Greece</p>
+                                <p class="text-lg font-bold text-cyan-500">$720<span class="text-sm font-normal text-gray-500">/person</span></p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
+                         <div class="relative">
+                            <img src="https://cdn-ajfhi.nitrocdn.com/KGztweKcUtUgsFQkUHxObgZRMXOaBfJI/assets/images/optimized/rev-12ef57a/tanzania-specialist.com/wp-content/uploads/2023/08/zanzibar_header-1920x800.jpg" class="w-full h-56 object-cover transform group-hover:scale-105 transition-transform duration-300" alt="Zanzibar">
+                             <div class="absolute top-4 right-4 bg-white/80 p-2 rounded-full cursor-pointer"><i data-feather="bookmark" class="w-5 h-5 text-gray-600"></i></div>
+                              <div class="absolute bottom-4 left-4 bg-white/80 px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-1"><i data-feather="star" class="w-4 h-4 text-yellow-500 fill-current"></i> 4.8</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold text-gray-800">Zanzibar</h3>
+                            <div class="flex justify-between items-center mt-2">
+                                <p class="text-gray-500 flex items-center"><i data-feather="map-pin" class="w-4 h-4 mr-2"></i>Tanzania</p>
+                                <p class="text-lg font-bold text-cyan-500">$1050<span class="text-sm font-normal text-gray-500">/person</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-6 text-center">
+                 <h2 class="text-3xl font-bold text-gray-800 mb-12">Let's go on an adventure</h2>
+                 <div class="flex items-center justify-center space-x-4 md:space-x-8">
+                     <div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden shadow-lg border-4 border-white transform hover:scale-110 hover:border-cyan-400 transition-all duration-300">
+                         <img src="https://cdn-ajfhi.nitrocdn.com/KGztweKcUtUgsFQkUHxObgZRMXOaBfJI/assets/images/optimized/rev-12ef57a/tanzania-specialist.com/wp-content/uploads/2023/08/zanzibar_header-1920x800.jpg" alt="Adventure 1" class="w-full h-full object-cover">
+                     </div>
+                      <div class="w-28 h-28 md:w-40 md:h-40 rounded-full overflow-hidden shadow-lg border-4 border-white transform hover:scale-110 hover:border-cyan-400 transition-all duration-300">
+                         <img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?q=80&w=2070&auto=format&fit=crop" alt="Adventure 2" class="w-full h-full object-cover">
+                     </div>
+                      <div class="w-24 h-24 md:w-32 md:h-32 rounded-full overflow-hidden shadow-lg border-4 border-white transform hover:scale-110 hover:border-cyan-400 transition-all duration-300">
+                         <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?q=80&w=2070&auto=format&fit=crop" alt="Adventure 3" class="w-full h-full object-cover">
+                     </div>
+                      <div class="w-20 h-20 md:w-28 md:h-28 rounded-full overflow-hidden shadow-lg border-4 border-white transform hover:scale-110 hover:border-cyan-400 transition-all duration-300">
+                         <img src="https://images.unsplash.com/photo-1440778303588-435521a205bc?q=80&w=2070&auto=format&fit=crop" alt="Adventure 4" class="w-full h-full object-cover">
+                     </div>
+                 </div>
+            </div>
+        </section>
+        
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Book tickets and go now!</h2>
+                     <div class="relative w-full max-w-4xl mx-auto h-96 rounded-2xl overflow-hidden shadow-2xl my-10 group video-bg">
+                        <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                             <button class="bg-white/30 backdrop-blur-sm text-white w-20 h-20 rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform">
+                                <i data-feather="play" class="w-10 h-10 fill-current ml-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <button class="bg-cyan-400 text-white px-8 py-3 rounded-lg hover:bg-cyan-500 transition font-semibold text-lg custom-shadow">Book Now</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                <div class="lg:col-span-2">
+                    <h3 class="text-2xl font-bold mb-4">Tripgoo</h3>
+                    <p class="text-gray-400 max-w-sm">Your gateway to unforgettable island adventures. Discover, book, and explore the world's most beautiful destinations.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">About</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Features</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">News</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Why Tripgoo?</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Careers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                 <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white">Help Center</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center text-center">
+                <p class="text-gray-500">&copy; 2025 Tripgoo. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-feather="instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-feather="facebook"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i data-feather="twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // Feather Icons
+        feather.replace();
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
